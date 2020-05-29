@@ -10,7 +10,7 @@ Ce choix permet de pouvoir travailler en mode client/serveur avec plusieurs pers
 
 L'éditeur XLIFF peut aussi bien être utilisé par des développeurs, qui souhaitent créer de nouvelles chaines à insérer dans l'application, que par des traducteurs qui s'occupent de la traduction de ces chaines. Plusieurs traducteurs peuvent ainsi être impliqués et le risque de collision est réduit lorsque l'on travaille directement sur des enregistrements et des tables.
 
-⚠️ Voici la configuration des tables qui doit être respecter minutieusement :
+⚠️ **Voici la configuration des tables qui doit être respecter minutieusement** :
 
 _Les tables peuvent être nommées selon votre choix, cependant nous vous recommandons d'utiliser les noms suivants pour chaque table afin de les différencier de vos propres tables._
 
