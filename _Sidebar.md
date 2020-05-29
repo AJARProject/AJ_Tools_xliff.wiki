@@ -14,5 +14,5 @@
 
   * [Introduction](https://github.com/AJARProject/AJ_Tools_xliff/wiki/FR---1.-Introduction)
   * [Installation et dépendances](https://github.com/AJARProject/AJ_Tools_xliff/wiki/FR---2.-Installation-et-dépendances)
-  * [Méthodes du composant](https://github.com/AJARProject/AJ_Tools_xliff/wiki/FR---3.-License)
+  * [License](https://github.com/AJARProject/AJ_Tools_xliff/wiki/FR---3.-License)
   * [Description fonctionnelle](https://github.com/AJARProject/AJ_Tools_xliff/wiki/FR---4.-Description-fonctionnelle)
