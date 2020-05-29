@@ -1,6 +1,6 @@
 # Qu'est-ce que AJ_Tools_xliff
 
-AJ_Tools_xliff est un composant développé avec 4D V17. Son utilisation est destinée aux développeurs 4D et aux traducteurs. Il vous permet de gérer les traductions XLIFF de votre application 4D.
+AJ_Tools_xliff est un composant développé avec 4D V17. Son utilisation est destiné aux développeurs 4D et aux traducteurs. Il vous permet de gérer les traductions XLIFF de votre application 4D.
 
 Le composant vous donne accès à une interface pratique afin de gérer les chaines de texte de votre application.
 
