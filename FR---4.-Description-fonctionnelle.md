@@ -36,7 +36,7 @@ L'en-tête à plusieurs fonctionnalités :
 * **Copy :xliff:** : Ce bouton va copier le code XLIFF afin de pouvoir le coller dans vos objets de formulaire. Le résultat ressemble à cela ":xliff:<string_name>".
 * **Import/Export bouton** : Ce bouton vous permet d'importer et d'exporter des fichiers XLIFF.
   * **Import**: Cela va importer tous les fichiers XLIFF présents dans le dossier "Resources". Au niveau de la base de données, cela va mettre à jour les données existantes, créer les données manquantes et supprimer les données qui ne sont plus présentes. Attention, lors de l'import, toutes modifications sur les tables seront perdues.
-  * **Export** : Exporter l'état actuel des XLIFF de vos tables dans ledossier "Resources". Attention, cela va écraser tous les fichiers XLIFF existants dans votre application.
+  * **Export** : Exporter l'état actuel des XLIFF de vos tables dans le dossier "Resources". Attention, cela va écraser tous les fichiers XLIFF existants dans votre application.
 * **Import/Export date et heure** : Vous pouvez voir la date et l'heure des derniers import et export .
 
 # Édition
