@@ -32,7 +32,7 @@ L'en-tête à plusieurs fonctionnalités :
 * **Modifier** : Ce bouton vous permet de modifier les traductions et les notes d'une chaine. Cela verrouille l'enregistrement. Lorsque vous cliquez, deux boutons apparaissent :
   * **Annuler** : Permet d'annuler la modification courante.
   * **Sauver** : Permet de sauvegarder les modifications.
-* **Copy Code** : Ce bouton permet de copier le code 4D dans le presse-papier. Cela est très pratique lorsque vous devez insérer du code dans vos méthodes 4D, cliquez simplement sur le bouton and coller le code là où vous en avez besoin. Le code copié ressemble à cela "Get localized string("<string_name>")".
+* **Copy Code** : Ce bouton permet de copier le code 4D dans le presse-papier. Cela est très pratique lorsque vous devez insérer du code dans vos méthodes 4D, cliquez simplement sur le bouton et coller le code là où vous en avez besoin. Le code copié ressemble à cela "Get localized string("<string_name>")".
 * **Copy :xliff:** : Ce bouton va copier le code XLIFF afin de pouvoir le coller dans vos objets de formulaire. Le résultat ressemble à cela ":xliff:<string_name>".
 * **Import/Export bouton** : Ce bouton vous permet d'importer et d'exporter des fichiers XLIFF.
   * **Import**: Cela va importer tous les fichiers XLIFF présents dans le dossier "Resources". Au niveau de la base de données, cela va mettre à jour les données existantes, créer les données manquantes et supprimer les données qui ne sont plus présentes. Attention, lors de l'import, toutes modifications sur les tables seront perdues.
