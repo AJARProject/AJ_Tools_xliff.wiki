@@ -10,6 +10,6 @@ Le composant vous donne accès à une interface pratique afin de gérer les chai
 
 # Comment fonctionne XLIFF ?
 
-4D utilise des fichiers XLIFF pour gérer les traductions dans une application. Pour plus de détails, nous vous invitons à vous rendre sur la documentation officielle de 4D : **Annexe B : Architecture XLIFF**.
+4D utilise des fichiers XLIFF pour gérer les traductions dans une application. Pour plus de détails, nous vous invitons à vous rendre sur la documentation officielle de 4D : [Annexe C : Architecture XLIFF](https://doc.4d.com/4Dv17/4D/17.4/Annexe-C-Architecture-XLIFF.300-4880798.fr.html).
 
-Vous pouvez aussi vous référer aux spécifications officielles : **XLIFF 1.1 Specification**.
+Vous pouvez aussi vous référer aux spécifications officielles : [XLIFF 1.1 Specification](http://www.oasis-open.org/committees/xliff/documents/xliff-specification.htm).
