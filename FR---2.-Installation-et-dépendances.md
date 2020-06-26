@@ -81,7 +81,7 @@ Champs :
 
 Pour donner au composant l'autorisation d'utiliser ces tables, vous devez passer les dataClasses au composant. Vous devez utiliser la méthode "AJ_Tools_xliff_setTables" avant d'ouvrir l'éditeur. Cette méthode accepte 4 paramètres qui sont les dataClasses dans cet ordre (Language;File;Group;String).
 
-````
+````4d
   AJ_Tools_xliff_setTables (ds.language;ds.file;ds.group;ds.string)
 ````
 
