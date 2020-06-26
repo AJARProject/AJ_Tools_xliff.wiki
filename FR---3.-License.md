@@ -2,7 +2,7 @@
 
 Afin d'installer votre licence, vous devez exécuter la méthode "AJ_Tools_xliff_setLicense" avec la licence fournit.
 
-````
+````4d
   AJ_Tools_xliff_setTables (ds.language;ds.file;ds.group;ds.string)
   AJ_Tools_xliff_setLicense ("1DXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX")
 ````
